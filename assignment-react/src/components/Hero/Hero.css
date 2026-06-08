@@ -1,0 +1,154 @@
+.elementum-hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 160px;
+  padding-bottom: 450px;
+  overflow: hidden;
+}
+
+.hero-wrapper {
+  position: relative;
+  z-index: 10;
+}
+
+.left-decorative-svg {
+  position: absolute;
+  left: 40px;
+  top: 220px;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.hero-text-block {
+  text-align: center;
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.main-headline {
+  font-family: var(--font-heading);
+  font-size: 5rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text-primary);
+  letter-spacing: -2px;
+  margin-bottom: 2.5rem;
+}
+
+.purple-deco-shape {
+  position: absolute;
+  right: -50px;
+  top: 100px;
+  transform: rotate(-35deg);
+  pointer-events: none;
+}
+
+.purple-deco-shape .semicircle {
+  background-color: var(--accent-purple);
+  width: 60px;
+  height: 120px;
+  border-radius: 0 120px 120px 0;
+}
+
+.sub-paragraph {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Floating Team Circles Container */
+.team-circles-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 480px;
+  pointer-events: none;
+}
+
+.floating-team-circle {
+  position: absolute;
+  border-radius: var(--radius-round);
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  border: 4px solid var(--bg-color);
+  background-color: var(--surface-color);
+  transition: transform var(--transition-normal);
+  pointer-events: auto;
+}
+
+.floating-team-circle:hover {
+  transform: scale(1.1) translateY(-5px);
+  z-index: 15;
+}
+
+.floating-team-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1023px) {
+  .main-headline {
+    font-size: 3.8rem;
+  }
+  .left-decorative-svg {
+    display: none;
+  }
+  .purple-deco-shape {
+    right: 0px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementum-hero {
+    padding-top: 130px;
+    padding-bottom: 340px; /* Leave more space for stacked profiles on mobile */
+  }
+
+  .main-headline {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    letter-spacing: -1px;
+  }
+  
+  .purple-deco-shape {
+    display: none;
+  }
+
+  .sub-paragraph {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  /* Simplify profiles on mobile: grid instead of complex absolute floating */
+  .team-circles-container {
+    height: auto;
+    position: relative;
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 1rem;
+  }
+
+  .floating-team-circle {
+    position: relative !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    width: 70px !important;
+    height: 70px !important;
+  }
+}

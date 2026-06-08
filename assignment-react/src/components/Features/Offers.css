@@ -1,0 +1,93 @@
+.offers-section {
+  padding: 80px 0;
+  background-color: var(--bg-color);
+}
+
+.offers-main-title {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+  letter-spacing: -2px;
+  margin-bottom: 4rem;
+  text-align: left;
+}
+
+.offers-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-color);
+}
+
+.offers-row {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+  align-items: center;
+  transition: background-color var(--transition-fast);
+}
+
+.offers-row:hover {
+  background-color: rgba(230, 244, 234, 0.3); /* Extremely subtle mint green background */
+}
+
+.offers-row-left {
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-muted);
+  padding-right: 2rem;
+}
+
+.offers-row-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.offers-row-right h3 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: -1px;
+  color: var(--text-primary);
+}
+
+.row-arrow-icon {
+  color: var(--text-primary);
+  transition: transform var(--transition-normal);
+}
+
+.offers-row:hover .row-arrow-icon {
+  transform: translateX(12px);
+}
+
+@media (max-width: 1023px) {
+  .offers-main-title {
+    font-size: 3rem;
+  }
+  .offers-row-right h3 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .offers-main-title {
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+  }
+  .offers-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 2rem 0;
+  }
+  .offers-row-left {
+    padding-right: 0;
+  }
+  .offers-row-right h3 {
+    font-size: 1.6rem;
+  }
+}

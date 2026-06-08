@@ -1,0 +1,39 @@
+:root {
+  /* Color Palette (Clean White, Deep Charcoal, Highlights) */
+  --bg-color: #ffffff;
+  --text-primary: #000000;
+  --text-muted: #5f6368;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --surface-color: #f8f9fa;
+  --surface-hover: #f1f3f4;
+
+  /* Accent Highlight Colors from Figma */
+  --highlight-green-bg: #e6f4ea;
+  --highlight-green-text: #137333;
+  --highlight-pink-bg: #fce8e6;
+  --highlight-pink-text: #c5221f;
+  --highlight-yellow: #f9ab00;
+  --accent-purple: #8b5cf6;
+  
+  /* Footer Specific mint green */
+  --footer-bg: #daf0e3;
+
+  /* Typography */
+  --font-heading: 'Syne', 'Outfit', sans-serif;
+  --font-body: 'Outfit', 'Inter', sans-serif;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Border Radii */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-pill: 500px;
+  --radius-round: 50%;
+
+  /* Layout Container */
+  --container-width: 1280px;
+}
